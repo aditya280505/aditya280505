@@ -41,16 +41,17 @@ I enjoy working with data to uncover patterns, answer business questions, and co
 
 #### HR Attrition Analytics &nbsp; ![Completed](https://img.shields.io/badge/Completed-0F766E?style=flat-square)
 
-**Stack:** `Excel` `MySQL` `Power BI` `DAX`
+**Stack:** `Excel` `MySQL` `Power BI` `DAX`  
+*IBM HR Analytics Dataset*
 
-An end-to-end workforce analytics project on the IBM HR Analytics synthetic dataset, exploring attrition patterns and where HR teams could focus retention efforts.
+**Problem:** Understand why employees leave and identify workforce segments with the highest attrition.
 
-- Cleaned and prepared employee data in Excel
-- Ran exploratory analysis and business queries in MySQL
-- Built a two-page Power BI dashboard: Workforce Overview and Attrition Drivers
-- Analyzed attrition by department, age group, job role, overtime and salary
+- Analyzed 1,470 employee records across 35 attributes, identifying 237 leavers and an overall attrition rate of **16.12%**.
+- Cleaned and prepared employee data in Excel and used MySQL to analyze attrition by department, job role, overtime, age group and income.
+- Identified the highest attrition among Sales Representatives (**39.76%**) and the Sales department (**20.62%**). Employees working overtime had **30.53%** attrition compared to **10.44%** for non-overtime employees, while employees under 25 showed **39.18%** attrition.
+- Designed an interactive two-page Power BI dashboard covering **Workforce Overview** and **Attrition Drivers** to explore workforce patterns and key attrition drivers.
 
-**[View repository](https://github.com/aditya280505/HR-Attrition-Analytics)**
+**[View Repository](https://github.com/aditya280505/HR-Attrition-Analytics)**
 
 <br/>
 
